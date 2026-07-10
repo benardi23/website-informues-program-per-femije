@@ -1,0 +1,76 @@
+h1{
+    
+    
+    color: rgb(0, 133, 243);
+}
+
+.row {
+   background-color: beige;
+  display: flex;
+  align-items: center; /* vertical alignment */
+  gap: 7px;            /* space between image and text */
+}
+body{
+    background-image: url('./assets/monte.webp');
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.square-box {
+  width: 350px;
+  height: 350px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  text-align: center;
+  gap: 10px;               /* space between h1 and p */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.square-box h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.square-box p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 boxes per row */
+  gap: 20px; /* space between boxes */
+  justify-items: center;
+  align-items: center;
+}
+.square-info {
+  width: 350px;
+  height: 350px;
+  background: rgba(36, 235, 66, 0.8);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  text-align: center;
+  gap: 10px;               /* space between h1 and p */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.square-info h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.square-info p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}

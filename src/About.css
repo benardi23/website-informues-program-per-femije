@@ -1,0 +1,17 @@
+ .-box {
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 600px;
+    max-width: 90%;
+    margin: 20px auto;
+    border-radius: 0px; /* keeps it square */
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    color: #333;
+    text-align: justify;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.btnbtn{
+    text-align: center;
+}
